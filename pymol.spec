@@ -5,8 +5,8 @@
 
 Summary:	Molecular Graphics System
 Name:		pymol
-Version:	2.5.0
-Release:	2
+Version:	3.1.0
+Release:	1
 # Which files use following license:
 # BSD: main license of open source PyMOL and some plugins
 # MIT: modules/pymol_web/examples/sample13/jquery.js
@@ -17,9 +17,9 @@ Group:		Sciences/Chemistry
 URL:		https://www.pymol.org
 Source0:	https://github.com/schrodinger/pymol-open-source/archive/v%{version}/%{name}-open-source-%{version}.tar.gz
 Source1:	%{name}.png
-Patch0:		add_missing_math_linker.patch
+# dropped (no longer applies): Patch0:		add_missing_math_linker.patch
 # (upstream) https://github.com/schrodinger/pymol-open-source/issues/186
-Patch100: %{name}-2.5.0-commit_a37118f6780dd9f76cf0a89155801e54cdb2e14d.patch
+# dropped (no longer applies): Patch100: %{name}-3.1.0-commit_a37118f6780dd9f76cf0a89155801e54cdb2e14d.patch
 
 BuildRequires:	desktop-file-utils
 BuildRequires:	imagemagick
@@ -84,7 +84,7 @@ valuable tasks (such as editing PDB files) to assist you in your research.
 #---------------------------------------------------------------------------
 
 %prep
-%autosetup -p1 -n %{name}-open-source-%{version}
+%autosetup -p1 -n pymol-open-source-3.1.0
 ln -sr modules/web modules/pymol_web
 
 %build
